@@ -32,7 +32,7 @@ Zero external dependencies. Single binary. Works offline.
 ### Build & Run
 
 ```bash
-git clone https://github.com/yourusername/llmspends.git
+git clone https://github.com/mmuteeullah/llmspends.git
 cd llmspends
 go build -o llmspends .
 ./llmspends
@@ -43,7 +43,7 @@ This builds a single binary, starts the server on port 8080, and opens the dashb
 ### Install with `go install`
 
 ```bash
-go install github.com/yourusername/llmspends@latest
+go install github.com/mmuteeullah/llmspends@latest
 llmspends
 ```
 
