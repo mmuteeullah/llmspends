@@ -1,0 +1,6 @@
+llmspends
+*.exe
+.env*
+.DS_Store
+.claude/
+.codegraph/
