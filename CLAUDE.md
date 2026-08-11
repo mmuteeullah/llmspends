@@ -1,9 +1,9 @@
 # claudespends (llmspends)
 
-LLM API cost tracker and analytics dashboard. Scans Claude Code logs and calculates spending.
+LLM API cost tracker + analytics dashboard. Scans Claude Code logs, calculates spending.
 
 ## Tech Stack
-Go 1.22 / stdlib HTTP server / Vanilla JS + Chart.js / Embedded static files
+Go 1.22 / stdlib HTTP server / Vanilla JS + Chart.js / embedded static files
 
 ## How to Run
 ```bash
@@ -30,5 +30,13 @@ static/
 - Static files embedded via `embed.FS`
 - Parallel file discovery using `NumCPU` workers
 - Deduplication by RequestID
-- Cost calculation uses hard-coded per-model rates in `pricing.go`
+- Cost calc uses hard-coded per-model rates in `pricing.go`
 - Use gopls LSP for navigation (Go project)
+
+## Kernel context (knowledge / decisions / status)
+
+Briefing imported; read full note on demand.
+
+@/Users/b0lt/kernel/claudespends/CLAUDE.md
+
+Full detail (read when needed): `~/kernel/claudespends/claudespends.md`.
